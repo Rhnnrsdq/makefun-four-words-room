@@ -5,7 +5,7 @@ import sys
 
 LINE = (
     "Welcome lunch for the new hire, the guy he's replacing two seats down: "
-    "\"So you're the one taking over his - oh. Oh, nobody told him yet.\""
+    "\"So you're taking over his - oh. Oh no. Nobody's told him yet.\""
 )
 
 
